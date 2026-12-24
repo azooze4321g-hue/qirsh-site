@@ -32,7 +32,7 @@ body{margin:0;padding:12px 16px;font:16px/24px system-ui,sans-serif;background:t
   document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
   document.documentElement.className = theme;
   var status = document.getElementById('status');
-  status.textContent = lang === 'ar' ? 'جاري تحميل التحقّق…' : 'Loading verification…';
+  status.textContent = lang === 'ar' ? 'نجهّز التحقّق…' : 'Loading verification…';
   function send(type, value) {
     var message = { version: 1, attemptId: attempt, type: type };
     if (type === 'token') message.token = value;
@@ -43,7 +43,7 @@ body{margin:0;padding:12px 16px;font:16px/24px system-ui,sans-serif;background:t
     status.className = value;
     status.textContent = value === 'interactive'
       ? (lang === 'ar' ? 'كمّل التحقّق عشان تتابع.' : 'Complete the check to continue.')
-      : (lang === 'ar' ? 'جاري التحقّق…' : 'Checking…');
+      : (lang === 'ar' ? 'نتحقّق…' : 'Checking…');
     send('phase', value);
   }
   window.qirshChallengeLoaded = function () {

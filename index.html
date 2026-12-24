@@ -20,7 +20,7 @@
 <link rel="icon" type="image/png" href="/assets/img/qirsh-logo-light.png">
 <link rel="icon" type="image/png" href="/assets/img/qirsh-logo-dark.png" media="(prefers-color-scheme: dark)">
 <link rel="apple-touch-icon" href="/assets/img/icon-192.png">
-<link rel="stylesheet" href="/assets/site.css?v=7434ad8c54">
+<link rel="stylesheet" href="/assets/site.css?v=a8fdb5ecf0">
 <script>(function(){var d=document.documentElement,q=null,l=null;
 try{q=new URLSearchParams(location.search).get('lang');l=localStorage.getItem('qirsh-lang')}catch(e){}
 if(q==='ar'||q==='en'){l=q;try{localStorage.setItem('qirsh-lang',l)}catch(e){}}
@@ -63,7 +63,7 @@ d.className+=' js lang-'+l;d.lang=l;d.dir=l==='ar'?'rtl':'ltr';})();</script>
       <h2>Three steps to your number.</h2>
       <ol class="steps">
         <li><h3>Add your salary and payday</h3><p>Qirsh runs on your payday, not on the 1st of the month.</p></li>
-        <li><h3>Add your bills and savings goal</h3><p>Qirsh holds them back before you spend.</p></li>
+        <li><h3>Add your bills and savings goal</h3><p>Qirsh counts them in your plan.</p></li>
         <li><h3>See what you can spend today</h3><p>One number a day that adjusts as you spend.</p></li>
       </ol>
     </div>
@@ -91,7 +91,7 @@ d.className+=' js lang-'+l;d.lang=l;d.dir=l==='ar'?'rtl':'ltr';})();</script>
       <div class="launch-copy">
         <h2>Ask Qirsh about your spending.</h2>
         <p class="launch-intro">Where did my money go this week? What could I change to save more? Ask in Arabic or English and talk through an answer based on the spending you’ve logged.</p>
-        <p class="launch-note">Chat is available with Qirsh Pro. It needs an account and an internet connection.</p>
+        <p class="launch-note">Chat comes with Qirsh Pro, with a usage limit. It needs an account and internet, and asks before it shares your data.</p>
       </div>
       <figure class="assistant-stage">
         <img class="native-screen" src="/assets/img/launch-chat-en.webp" width="540" height="1200" loading="lazy" alt="Qirsh’s English chat preview, with a sample question and reply about spending.">
@@ -122,11 +122,11 @@ d.className+=' js lang-'+l;d.lang=l;d.dir=l==='ar'?'rtl':'ltr';})();</script>
       <div class="plan-columns">
         <div>
           <h3>Free</h3>
-          <ul><li>Daily spending and purchase checks</li><li>Bills, instalments, savings and wishes</li><li>Expense logging and Excel or CSV import</li><li>Current-period analytics</li></ul>
+          <ul><li>Daily spending and purchase checks</li><li>Bills, instalments, savings and wishes</li><li>Expense logging, bank messages, and Excel or CSV import</li><li>Analytics for this period, and a list of your past periods</li><li>Short money lessons</li><li>A recap when a pay period ends</li><li>A home-screen widget with what’s left today</li></ul>
         </div>
         <div>
           <h3>Qirsh Pro</h3>
-          <ul><li>Chat with Qirsh in Arabic or English</li><li>Cloud backup and restore on a new phone</li><li>Analytics across all your periods</li><li>Export your records to Excel</li></ul>
+          <ul><li>Chat with Qirsh in Arabic or English</li><li>Cloud backup and restore on a new phone</li><li>Spending insights, and analytics for past periods</li><li>Smart wishes and a smarter purchase check</li><li>More themes, outfits and colours for Qirsh</li><li>Export your transactions to Excel</li></ul>
         </div>
       </div>
       <p class="launch-note">Start tracking offline without an account or a bank connection. No ads.</p>
@@ -136,8 +136,8 @@ d.className+=' js lang-'+l;d.lang=l;d.dir=l==='ar'?'rtl':'ltr';})();</script>
   <section id="questions" class="launch-section">
     <div class="wrap faq">
       <h2>Quick questions.</h2>
-      <details><summary>Do I need to link my bank?</summary><p>No. Log purchases yourself, paste your bank's text messages, or import an Excel or CSV file.</p></details>
-      <details><summary>Is Qirsh free?</summary><p>Yes. The budget, bills and savings are free. Pro adds the Qirsh chat, cloud backup and analytics across all your periods.</p></details>
+      <details><summary>Do I need to link my bank?</summary><p>No. Log purchases yourself, paste or share your bank's messages, or import an Excel or CSV file. On Android you can also turn on Bank alerts.</p></details>
+      <details><summary>Is Qirsh free?</summary><p>Yes. The budget, bills, savings and lessons are free. Pro adds the Qirsh chat, cloud backup and more.</p></details>
       <details><summary>I'm paid every two weeks. Does it work?</summary><p>Yes. Pick monthly or every two weeks, and Qirsh follows your payday.</p></details>
       <details><summary>What if I'm paid in another currency?</summary><p>Qirsh works with the riyal, the dirham, the dinar, the dollar and more.</p></details>
       <details><summary>Where are my expenses kept?</summary><p>On your phone. Cloud backup is optional with Pro, and you can delete your account any time.</p></details>
@@ -168,7 +168,7 @@ d.className+=' js lang-'+l;d.lang=l;d.dir=l==='ar'?'rtl':'ltr';})();</script>
       <h2>ثلاث خطوات وتعرف رقمك.</h2>
       <ol class="steps">
         <li><h3>حط راتبك وموعده</h3><p>قرش يمشي على موعد راتبك، مو على أول الشهر.</p></li>
-        <li><h3>حط فواتيرك وهدف ادخارك</h3><p>قرش يحجزها من الراتب قبل لا تصرف.</p></li>
+        <li><h3>حط فواتيرك وهدف ادخارك</h3><p>قرش يحسبها في خطتك.</p></li>
         <li><h3>شوف كم تقدر تصرف اليوم</h3><p>رقم واحد كل يوم، ويتعدّل مع صرفك.</p></li>
       </ol>
     </div>
@@ -196,7 +196,7 @@ d.className+=' js lang-'+l;d.lang=l;d.dir=l==='ar'?'rtl':'ltr';})();</script>
       <div class="launch-copy">
         <h2>اسأل قرش عن صرفك.</h2>
         <p class="launch-intro">وين راحت فلوسي هالأسبوع؟ وش أقدر أغيّر عشان أدّخر أكثر؟ اسأل بالعربي أو بالإنجليزي، وقرش يجاوبك من مصاريفك المسجّلة.</p>
-        <p class="launch-note">محادثة قرش متاحة مع برو. تحتاج حساب وإنترنت.</p>
+        <p class="launch-note">محادثة قرش مع برو، ولها حد استخدام. تحتاج حساب وإنترنت، وتاخذ موافقتك قبل ما ترسل بياناتك.</p>
       </div>
       <figure class="assistant-stage">
         <img class="native-screen" src="/assets/img/launch-chat-ar.webp" width="540" height="1200" loading="lazy" alt="معاينة محادثة قرش بالعربي، فيها مثال لسؤال ورد عن الصرف.">
@@ -227,11 +227,11 @@ d.className+=' js lang-'+l;d.lang=l;d.dir=l==='ar'?'rtl':'ltr';})();</script>
       <div class="plan-columns">
         <div>
           <h3>مجاني</h3>
-          <ul><li>ميزانية اليوم ومعاينة الشراء</li><li>الفواتير والأقساط والادخار والأمنيات</li><li>تسجيل المصاريف واستيراد ملفات <bdi>Excel</bdi> أو <bdi>CSV</bdi></li><li>تحليلات الفترة الحالية</li></ul>
+          <ul><li>ميزانية اليوم ومعاينة الشراء</li><li>الفواتير والأقساط والادخار والأمنيات</li><li>تسجيل المصاريف، ورسائل البنك، واستيراد <bdi>Excel</bdi> أو <bdi>CSV</bdi></li><li>تحليلات الفترة الحالية، وقائمة فتراتك السابقة</li><li>دروس قصيرة عن الفلوس</li><li>ملخص فترتك لما تخلص</li><li>ويدجت يوريك الباقي اليوم</li></ul>
         </div>
         <div>
           <h3>قرش برو</h3>
-          <ul><li>محادثة قرش بالعربي أو بالإنجليزي</li><li>نسخ سحابي واستعادة إذا غيّرت جوالك</li><li>تحليلات لكل فتراتك</li><li>تصدير سجلك إلى <bdi>Excel</bdi></li></ul>
+          <ul><li>محادثة قرش بالعربي أو بالإنجليزي</li><li>نسخ سحابي واستعادة إذا غيّرت جوالك</li><li>ملاحظات قرش وتحليلات فتراتك السابقة</li><li>أمنيات ذكية وحسبة أذكى قبل تشتري</li><li>مظاهر ولبس وألوان لقرش</li><li>تصدير عملياتك إلى <bdi>Excel</bdi></li></ul>
         </div>
       </div>
       <p class="launch-note">سجّل مصاريفك بدون إنترنت أو حساب أو ربط بالبنك. وبدون إعلانات.</p>
@@ -241,8 +241,8 @@ d.className+=' js lang-'+l;d.lang=l;d.dir=l==='ar'?'rtl':'ltr';})();</script>
   <section id="questions-ar" class="launch-section">
     <div class="wrap faq">
       <h2>أسئلة سريعة.</h2>
-      <details><summary>لازم أربط حسابي البنكي؟</summary><p>لا. سجّل مصاريفك بنفسك، أو الصق رسائل البنك، أو استورد ملف Excel أو CSV.</p></details>
-      <details><summary>قرش مجاني؟</summary><p>إيه. الميزانية والفواتير والادخار مجانية. برو يضيف محادثة قرش والنسخ السحابي وتحليلات كل فتراتك.</p></details>
+      <details><summary>لازم أربط حسابي البنكي؟</summary><p>لا. سجّل مصاريفك بنفسك، أو الصق رسائل البنك أو شاركها، أو استورد ملف Excel أو CSV. وعلى أندرويد تقدر تفعّل تنبيهات البنك.</p></details>
+      <details><summary>قرش مجاني؟</summary><p>إيه. الميزانية والفواتير والادخار والدروس مجانية. برو يضيف محادثة قرش والنسخ السحابي ومزايا ثانية.</p></details>
       <details><summary>راتبي ينزل كل أسبوعين، ينفع؟</summary><p>إيه. اختر شهري أو كل أسبوعين، وقرش يمشي على موعد راتبك.</p></details>
       <details><summary>ينفع لو راتبي بعملة ثانية؟</summary><p>إيه. قرش يشتغل بالريال والدرهم والدينار والدولار وغيرها.</p></details>
       <details><summary>وين تنحفظ مصاريفي؟</summary><p>على جوالك. النسخ السحابي اختياري مع برو، وتقدر تحذف حسابك متى ما بغيت.</p></details>
