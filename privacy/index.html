@@ -116,7 +116,7 @@ protection.</p>
 
 <h2>3. Bank messages and notifications</h2>
 <p>You can paste or share a bank message for local review. On Android, you can also allow Qirsh to receive notifications from selected bank apps. In versions offering bank-text capture, Android can deliver new texts after you grant permission. Qirsh keeps texts from recognised bank senders and skips verification codes it recognises. It cannot open your SMS inbox or send texts.</p>
-<p>These notices wait encrypted on your phone. When Qirsh is active, it asks you before recording a transaction. You can see the bank messages Qirsh read in the last 30 days, and what each one became, under Bank alerts. Once a message is 30 days old, its record is deleted the next time you open Qirsh or a new bank message arrives. Until then it also holds the bank’s name and the card’s last four digits, so Qirsh can recognise a second copy of the message. When a message is processed or answered, its original text is replaced with a copy that hides the card numbers, account numbers and names Qirsh recognises. A local fingerprint can recognise the same answer for 24 hours after you give it. Turning capture off in Qirsh clears these messages and their records. The fingerprints of your answers are not cleared then.</p>
+<p>These notices wait encrypted on your phone. When Qirsh is active, it asks you before recording a transaction. You can see the bank messages Qirsh read in the last 30 days, and what each one became, under Bank alerts. Once a message is 30 days old, its record is deleted the next time you open Qirsh or a new bank message arrives. Until then the record also holds what Qirsh read from the message: the amount and date, the shop’s or person’s name, the bank’s name, the last digits of the card or account, and sometimes the bank’s reference number. Qirsh uses it to show you what it read and to recognise a second copy of the message. When a message is processed or answered, its original text is replaced with a copy that hides the card numbers, account numbers and names Qirsh recognises. A local fingerprint can recognise the same answer for 24 hours after you give it. Turning capture off in Qirsh clears these messages and their records. The fingerprints of your answers are not cleared then.</p>
 <p>The capture feature processes notices on your phone. The queue is separate from AI and cloud backup. Saved transactions become ordinary ledger entries. Optional backup copies the ledger, including notes saved by older versions. If you use the assistant, the spending data you share may include a shop name from an entry. See sections 6 and 7.</p>
 
 <h2>4. Your account</h2>
@@ -137,7 +137,7 @@ reset your password. It processes your IP address and technical browser signals.
 under its <a href="https://www.cloudflare.com/turnstile-privacy-policy/">Turnstile privacy terms</a>.</p>
 
 <h2>5. Purchases</h2>
-<p>Qirsh Pro is bought through Google Play or the Apple App Store, which handle the payment and do not
+<p>Qirsh Pro is bought through Google Play, which handles the payment and does not
 give us your card or bank details. We use <strong>RevenueCat</strong> to manage subscriptions. When you are signed in, it receives a random
 account ID (not your email), your IP address, which can show your country, and your Qirsh purchase records from the store. It tells our server whether your
 subscription is active.</p>
@@ -171,6 +171,7 @@ assistant uses a model from <strong>OpenAI</strong>.</p>
 <p>The app does not attach your email address, the text of bank SMS messages or card details. Anything you
 type into a message or a note is sent as written, so please do not type passwords, card numbers or anything
 else you do not want processed outside your phone.</p>
+<p>If you use the microphone in the chat, your phone’s own speech service receives the audio, and Qirsh receives only the text.</p>
 <p>You can change the names choice in the chat at any time, turn memory off, delete notes or stop using the
 assistant. These choices apply to future messages.</p>
 
@@ -235,7 +236,7 @@ unrelated details in screenshots.</p>
   <tr><td>PostHog</td><td>Usage statistics</td><td>Germany</td></tr>
   <tr><td>Expo</td><td>App updates</td><td>United States</td></tr>
   <tr><td>RevenueCat</td><td>Subscription status</td><td>United States</td></tr>
-  <tr><td>Google Play, Apple App Store</td><td>Purchases and payment</td><td>Under each store’s terms</td></tr>
+  <tr><td>Google Play</td><td>Purchases and payment</td><td>Under its terms</td></tr>
   <tr><td>Resend</td><td>Account emails</td><td>United States (sent from Ireland)</td></tr>
   <tr><td>Cloudflare</td><td>Bot check for accounts</td><td>International network</td></tr>
   <tr><td>Google Workspace</td><td>Support email</td><td>International network</td></tr>
@@ -299,7 +300,7 @@ cloud backup. The app then asks whether to keep or erase the budget on your phon
 <p>Some limited records may remain after deletion, as listed in section 12: purchase records held by the stores
 and RevenueCat, trial and purchase identifiers, assistant usage totals, security logs, support emails, short-lived provider backups
 and records the law requires us to keep. Copies you exported or shared yourself are not affected.</p>
-<p>Deleting your account does not cancel a subscription. Cancel it in Google Play or the App Store.</p>
+<p>Deleting your account does not cancel a subscription. Cancel it in Google Play.</p>
 
 <h2>16. Age</h2>
 <p>Qirsh is for people aged <strong>18 and over</strong>. If you believe someone under 18 has an account,
@@ -347,7 +348,7 @@ please say so in the subject line.</p>
 
 <h2>٣. رسائل البنك وإشعاراته</h2>
 <p>يمكنك لصق رسالة البنك أو مشاركتها مع قرش لمراجعتها على جهازك. على أندرويد، يمكنك السماح باستقبال إشعارات تطبيقات البنوك التي تختارها. وفي النسخ التي تتيح استقبال رسائل البنك الجديدة، يمرّر أندرويد الرسائل الواردة بعد منح الإذن. يحتفظ قرش برسائل مرسلي البنوك الذين يتعرّف عليهم، ويتجاهل رموز التحقق التي يتعرّف عليها. ولا يفتح صندوق الرسائل ولا يرسل رسائل نصية.</p>
-<p>تنتظر هذه التنبيهات مشفّرة على جهازك. عندما تفتح قرش، يطلب موافقتك قبل تسجيل أي عملية. تجد رسائل البنك التي قرأها قرش في آخر ٣٠ يومًا وما سجّله من كل رسالة ضمن «تنبيهات البنك». بعد ٣٠ يومًا من وصول الرسالة، يُحذف سجلها عند فتح قرش أو وصول رسالة بنك جديدة، ويبقى فيه حتى ذلك الحين اسم البنك وآخر أربعة أرقام من البطاقة لتمييز النسخ المكررة من الرسالة. عند معالجة الرسالة أو الإجابة عنها، تحل محل نصها الأصلي نسخة تخفي أرقام البطاقات والحسابات والأسماء التي يتعرف عليها قرش. وتتيح بصمة رقمية محلية تذكّر إجابتك لمدة ٢٤ ساعة من وقت الإجابة. عند إيقاف القراءة داخل قرش، تُمسح هذه الرسائل وسجلاتها، ولا تُمسح حينها بصمات إجاباتك.</p>
+<p>تنتظر هذه التنبيهات مشفّرة على جهازك. عندما تفتح قرش، يطلب موافقتك قبل تسجيل أي عملية. تجد رسائل البنك التي قرأها قرش في آخر ٣٠ يومًا وما سجّله من كل رسالة ضمن «تنبيهات البنك». بعد ٣٠ يومًا من وصول الرسالة، يُحذف سجلها عند فتح قرش أو وصول رسالة بنك جديدة. وحتى ذلك الحين، يحتفظ السجل أيضاً بما قرأه قرش من الرسالة: المبلغ والتاريخ، واسم المتجر أو الشخص، واسم البنك، وآخر أرقام البطاقة أو الحساب، وأحياناً رقم العملية لدى البنك. ويستخدمه قرش ليعرض لك ما قرأه وليميّز النسخ المكررة من الرسالة. عند معالجة الرسالة أو الإجابة عنها، تحل محل نصها الأصلي نسخة تخفي أرقام البطاقات والحسابات والأسماء التي يتعرف عليها قرش. وتتيح بصمة رقمية محلية تذكّر إجابتك لمدة ٢٤ ساعة من وقت الإجابة. عند إيقاف القراءة داخل قرش، تُمسح هذه الرسائل وسجلاتها، ولا تُمسح حينها بصمات إجاباتك.</p>
 <p>يعالج قرش التنبيهات على جهازك. قائمة التنبيهات منفصلة عن المساعد الذكي والنسخ الاحتياطي السحابي. بعد التسجيل تصبح العملية جزءًا من سجلّك المالي. إذا فعّلت النسخ الاحتياطي، تشمل النسخة الملاحظات المحفوظة في السجل، ومنها ملاحظات النسخ القديمة. وإذا استخدمت المساعد، فقد تتضمن بيانات الصرف التي تشاركها اسم متجر من السجل. انظر القسمين ٦ و٧.</p>
 
 <h2>٤. حسابك</h2>
@@ -363,7 +364,7 @@ please say so in the subject line.</p>
 <p>تُرسل رسائل الحساب، مثل تأكيد التسجيل وإعادة تعيين كلمة المرور، عبر <strong>Resend</strong>، وتتضمن الرسالة ورابطها دون كلمة مرورك أو بيانات ميزانيتك، وتتبّع فتح الرسائل والنقر على روابطها معطّل. ولمنع البرامج الآلية، قد يعرض التطبيق فحص <strong>Cloudflare Turnstile</strong> عند إنشاء الحساب أو تسجيل الدخول أو إعادة تعيين كلمة المرور، وهو يعالج عنوان IP وإشارات تقنية من المتصفح. وتستخدم Cloudflare هذه الإشارات أيضاً لتحسين أدوات كشف الروبوتات لديها وفق <a href="https://www.cloudflare.com/turnstile-privacy-policy/">شروط الخصوصية الخاصة بـ Turnstile</a>.</p>
 
 <h2>٥. المشتريات</h2>
-<p>يُشترى قرش برو عبر Google Play أو App Store، ويتولى المتجر عملية الدفع، ولا يعطينا بيانات بطاقتك أو حسابك البنكي. ونستخدم <strong>RevenueCat</strong> لإدارة الاشتراكات. عند تسجيل دخولك، يتلقى معرّفاً عشوائياً لحسابك (وليس بريدك الإلكتروني)، وعنوان IP الذي قد يدل على بلدك، وسجل مشترياتك في قرش من المتجر. ويُبلغ خادمنا بما إذا كان اشتراكك فعّالاً.</p>
+<p>يُشترى قرش برو عبر Google Play، ويتولى المتجر عملية الدفع، ولا يعطينا بيانات بطاقتك أو حسابك البنكي. ونستخدم <strong>RevenueCat</strong> لإدارة الاشتراكات. عند تسجيل دخولك، يتلقى معرّفاً عشوائياً لحسابك (وليس بريدك الإلكتروني)، وعنوان IP الذي قد يدل على بلدك، وسجل مشترياتك في قرش من المتجر. ويُبلغ خادمنا بما إذا كان اشتراكك فعّالاً.</p>
 
 <h2>٦. النسخ الاحتياطي السحابي (قرش برو)</h2>
 <p>النسخ الاحتياطي السحابي <strong>متوقف إلى أن تفعّله بنفسك</strong>. إذا سجّلت الدخول باشتراك قرش برو وفعّلته، يرفع التطبيق نسخة من إعداداتك وخطة ميزانيتك وعملياتك وملاحظات المساعد المحفوظة، ويحدّثها باستمرار. ولا تشمل النسخة المحادثات. وتتضمن النسخة أيضاً أوقات التحديث ومعرّفاً للجهاز يُستخدم لاكتشاف التعديلات المتعارضة بين الأجهزة.</p>
@@ -383,6 +384,7 @@ please say so in the subject line.</p>
   <li>أسماء المتاجر والفواتير والأمنيات من ميزانيتك، ما لم توقف مشاركة الأسماء من إعدادات المحادثة.</li>
 </ul>
 <p>لا يرفق التطبيق بريدك الإلكتروني أو نصوص رسائل البنك أو بيانات البطاقات. أما ما تكتبه في رسالة أو ملاحظة فيُرسل كما كتبته، لذا نرجو ألا تكتب كلمات مرور أو أرقام بطاقات أو أي معلومات لا تريد معالجتها خارج جهازك.</p>
+<p>إذا استخدمت الميكروفون في المحادثة، تستقبل خدمة التعرف على الكلام في جهازك الصوت، ولا يتلقى قرش إلا النص.</p>
 <p>يمكنك في أي وقت تغيير اختيار مشاركة الأسماء من المحادثة، أو إيقاف الذاكرة، أو حذف الملاحظات، أو التوقف عن استخدام المساعد. وتسري هذه الخيارات على الرسائل اللاحقة.</p>
 
 <h3>مسار الرسالة وما يُحتفظ به</h3>
@@ -413,7 +415,7 @@ please say so in the subject line.</p>
   <tr><td>PostHog</td><td>إحصاءات الاستخدام</td><td>ألمانيا</td></tr>
   <tr><td>Expo</td><td>تحديثات التطبيق</td><td>الولايات المتحدة</td></tr>
   <tr><td>RevenueCat</td><td>حالة الاشتراك</td><td>الولايات المتحدة</td></tr>
-  <tr><td>Google Play وApp Store</td><td>الشراء والدفع</td><td>وفق شروط كل متجر</td></tr>
+  <tr><td>Google Play</td><td>الشراء والدفع</td><td>وفق شروطه</td></tr>
   <tr><td>Resend</td><td>رسائل الحساب</td><td>الولايات المتحدة (الإرسال من أيرلندا)</td></tr>
   <tr><td>Cloudflare</td><td>فحص التحقق للحسابات</td><td>شبكة دولية</td></tr>
   <tr><td>Google Workspace</td><td>بريد الدعم</td><td>شبكة دولية</td></tr>
@@ -459,7 +461,7 @@ please say so in the subject line.</p>
 <h2>١٥. حذف الحساب</h2>
 <p>اختر <strong>الملف ← الحساب ← حذف الحساب والبيانات</strong>. يؤدي ذلك إلى حذف حسابك وملفك ونسختك الاحتياطية السحابية، ثم يسألك التطبيق هل تحتفظ بالميزانية على جهازك أم تمسحها. ولا يمكن التراجع عن الحذف.</p>
 <p>قد تبقى بعد الحذف سجلات محدودة وردت في القسم ١٢: سجلات الشراء لدى المتاجر وRevenueCat، ومعرّفات التجربة والشراء، وإجمالي استخدام المساعد، والسجلات الأمنية، ومراسلات الدعم، والنسخ الاحتياطية قصيرة الأجل لدى المزوّدين، وما يوجب النظام حفظه. ولا يشمل الحذف النسخ التي صدّرتها أو شاركتها بنفسك.</p>
-<p>لا يلغي حذف الحساب الاشتراك، فألغِه من Google Play أو App Store.</p>
+<p>لا يلغي حذف الحساب الاشتراك، فألغِه من Google Play.</p>
 
 <h2>١٦. العمر</h2>
 <p>قرش مخصص لمن بلغوا <strong>١٨ سنة</strong> فأكثر. وإذا علمت بوجود حساب لشخص دون ١٨ سنة، تواصل معنا لنراجعه ونحذفه عند الاقتضاء.</p>
