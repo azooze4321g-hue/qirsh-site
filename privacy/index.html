@@ -71,8 +71,8 @@
   <div class="brand">Qirsh · قرش</div>
   <h1><span class="meta-en" lang="en" dir="ltr">Privacy Policy</span><span class="meta-ar" lang="ar" dir="rtl">سياسة الخصوصية</span></h1>
   <p class="meta">
-    <span class="meta-en" lang="en" dir="ltr">Effective: 24 December 2026</span>
-    <span class="meta-ar" lang="ar" dir="rtl">تاريخ السريان: ٢٤ ديسمبر ٢٠٢٦</span>
+    <span class="meta-en" lang="en" dir="ltr">Effective: 25 December 2026</span>
+    <span class="meta-ar" lang="ar" dir="rtl">تاريخ السريان: ٢٥ ديسمبر ٢٠٢٦</span>
   </p>
   <div class="toggle">
     <button id="btn-en" aria-pressed="true">English</button>
@@ -102,6 +102,7 @@ described in this policy under the Saudi Personal Data Protection Law (PDPL).</p
 <ul>
   <li>your income, payday and pay-period settings;</li>
   <li>transactions you add, edit or import (amount, date, category, shop name and any note);</li>
+  <li>for an entry from a bank message or notification, the bank’s name and the card’s last four digits, when Qirsh can read them;</li>
   <li>categories, bills, instalment plans, savings and wishes you record;</li>
   <li>assistant chats and saved assistant notes, if you use the assistant;</li>
   <li>your settings, such as language, theme and currency, and your progress in the lessons.</li>
@@ -112,7 +113,7 @@ available when the app is first set up, the data may be stored without this encr
 excluded from the phone’s automatic system backups, so if you remove the app or lose the phone, your budget
 can be recovered only from a Qirsh cloud backup (section 6). Your phone’s screen lock remains an important
 protection.</p>
-<p>You can edit or delete these records in the app. Removing the app deletes them from the phone.</p>
+<p>You can edit or delete these records in the app. The bank’s name and card digits cannot be edited. They are deleted with their transaction, and with the record of the bank message (section 3). Removing the app deletes all of these records from the phone.</p>
 
 <h2>3. Bank messages and notifications</h2>
 <p>You can paste or share a bank message for local review. On Android, you can also allow Qirsh to receive notifications from selected bank apps. In versions offering bank-text capture, Android can deliver new texts after you grant permission. Qirsh keeps texts from recognised bank senders and skips verification codes it recognises. It cannot open your SMS inbox or send texts.</p>
@@ -144,7 +145,8 @@ subscription is active.</p>
 
 <h2>6. Cloud backup (Qirsh Pro)</h2>
 <p>Cloud backup is <strong>off until you turn it on</strong>. If you are signed in with Qirsh Pro and turn it
-on, the app uploads a copy of your settings, budget plan, transactions and saved assistant notes, and keeps it up to date. Chats are not included. The backup also carries update times and a device identifier used to
+on, the app uploads a copy of your settings, budget plan, transactions (with any bank name and card digits saved
+with them) and saved assistant notes, and keeps it up to date. Chats are not included. The backup also carries update times and a device identifier used to
 detect conflicting changes between phones.</p>
 <p>The backup is stored with <strong>Supabase</strong> in Frankfurt, Germany. It is encrypted in transit and at
 rest, and access rules limit each account to its own backup. It is not end-to-end encrypted, so our
@@ -161,10 +163,13 @@ assistant uses a model from <strong>OpenAI</strong>.</p>
 <h3>What is sent with each message</h3>
 <ul>
   <li>your message and recent messages from the same chat;</li>
-  <li>a summary of your budget: what you planned, spent and have left this pay period, your savings and goal,
-  bills and instalments, recorded balance, category totals and, if you entered it, your first name;</li>
+  <li>a summary of your budget: your income and payday, what you planned, spent and have left this pay period,
+  your savings and goal, bills and instalments, wishes, recorded balance, category totals and, if you entered it,
+  your first name;</li>
+  <li>details of your latest purchases and refunds, and of older ones when your question needs them: the amount,
+  date and category and, unless you turned name sharing off, the name saved with each (such as the shop);</li>
   <li>other budget figures needed to answer your question, including totals from earlier periods;</li>
-  <li>the names of your categories, your Qirsh Pro status, replies left and renewal date, and which reminders are on;</li>
+  <li>the names of your categories, the headlines of your Insights cards, your language and currency, how Qirsh addresses you in Arabic, your Qirsh Pro status, replies left and renewal date, and which reminders are on, whether cloud backup is on, whether the phone is Android or an iPhone, and whether this version of Qirsh reads bank texts;</li>
   <li>saved assistant notes, if memory is on;</li>
   <li>shop, bill and wish names from your budget, unless you turned name sharing off in the chat settings.</li>
 </ul>
@@ -172,7 +177,8 @@ assistant uses a model from <strong>OpenAI</strong>.</p>
 type into a message or a note is sent as written, so please do not type passwords, card numbers or anything
 else you do not want processed outside your phone.</p>
 <p>If you use the microphone in the chat, your phone’s own speech service receives the audio, and Qirsh receives only the text.</p>
-<p>You can change the names choice in the chat at any time, turn memory off, delete notes or stop using the
+<p>If you turn off “Qirsh sees my numbers” in the chat settings, your budget data and saved notes are not sent with
+your messages. You can also change the names choice in the chat at any time, turn memory off, delete notes or stop using the
 assistant. These choices apply to future messages.</p>
 
 <h3>Where it goes and what is kept</h3>
@@ -339,12 +345,13 @@ please say so in the subject line.</p>
 <ul>
   <li>دخلك وموعد راتبك وإعدادات فترة الراتب؛</li>
   <li>العمليات التي تضيفها أو تعدّلها أو تستوردها (المبلغ والتاريخ والفئة واسم المتجر وأي ملاحظة)؛</li>
+  <li>اسم البنك وآخر أربعة أرقام من البطاقة للعمليات المسجّلة من رسائل البنك وإشعاراته، إن أمكن قراءتها؛</li>
   <li>الفئات والفواتير وخطط التقسيط والادخار والأمنيات التي تسجّلها؛</li>
   <li>محادثات المساعد وملاحظاته المحفوظة، إن استخدمته؛</li>
   <li>إعداداتك، مثل اللغة والمظهر والعملة، وتقدّمك في الدروس.</li>
 </ul>
 <p>لا تُرسل هذه البيانات إلينا إلا عبر المزايا الموضحة في الأقسام من ٤ إلى ٧، وإحصاءات الاستخدام الموضحة في القسم ٨، ومنها اللغة والعملة وتكرار الراتب وفئة العملية. يشفّر قرش قاعدة بياناته المحلية بمعيار AES-256 بمفتاح محفوظ في التخزين الآمن لجهازك. وإذا لم يكن التخزين الآمن متاحاً عند إعداد التطبيق أول مرة، فقد تُحفظ البيانات دون هذا التشفير. وعلى أندرويد، يُستثنى قرش من النسخ الاحتياطي التلقائي للنظام، لذا لا يمكن استعادة ميزانيتك بعد حذف التطبيق أو فقد الجهاز إلا من نسخة قرش الاحتياطية السحابية (القسم ٦). ويبقى قفل شاشة جهازك وسيلة حماية مهمة.</p>
-<p>يمكنك تعديل هذه السجلات أو حذفها من التطبيق، ويؤدي حذف التطبيق إلى حذفها من الجهاز.</p>
+<p>يمكنك تعديل هذه السجلات أو حذفها من التطبيق. أما اسم البنك وأرقام البطاقة فلا يمكن تعديلهما، ويُحذفان بحذف العملية وبحذف سجل رسالة البنك (القسم ٣). ويؤدي حذف التطبيق إلى حذف هذه السجلات كلها من الجهاز.</p>
 
 <h2>٣. رسائل البنك وإشعاراته</h2>
 <p>يمكنك لصق رسالة البنك أو مشاركتها مع قرش لمراجعتها على جهازك. على أندرويد، يمكنك السماح باستقبال إشعارات تطبيقات البنوك التي تختارها. وفي النسخ التي تتيح استقبال رسائل البنك الجديدة، يمرّر أندرويد الرسائل الواردة بعد منح الإذن. يحتفظ قرش برسائل مرسلي البنوك الذين يتعرّف عليهم، ويتجاهل رموز التحقق التي يتعرّف عليها. ولا يفتح صندوق الرسائل ولا يرسل رسائل نصية.</p>
@@ -367,7 +374,7 @@ please say so in the subject line.</p>
 <p>يُشترى قرش برو عبر Google Play، ويتولى المتجر عملية الدفع، ولا يعطينا بيانات بطاقتك أو حسابك البنكي. ونستخدم <strong>RevenueCat</strong> لإدارة الاشتراكات. عند تسجيل دخولك، يتلقى معرّفاً عشوائياً لحسابك (وليس بريدك الإلكتروني)، وعنوان IP الذي قد يدل على بلدك، وسجل مشترياتك في قرش من المتجر. ويُبلغ خادمنا بما إذا كان اشتراكك فعّالاً.</p>
 
 <h2>٦. النسخ الاحتياطي السحابي (قرش برو)</h2>
-<p>النسخ الاحتياطي السحابي <strong>متوقف إلى أن تفعّله بنفسك</strong>. إذا سجّلت الدخول باشتراك قرش برو وفعّلته، يرفع التطبيق نسخة من إعداداتك وخطة ميزانيتك وعملياتك وملاحظات المساعد المحفوظة، ويحدّثها باستمرار. ولا تشمل النسخة المحادثات. وتتضمن النسخة أيضاً أوقات التحديث ومعرّفاً للجهاز يُستخدم لاكتشاف التعديلات المتعارضة بين الأجهزة.</p>
+<p>النسخ الاحتياطي السحابي <strong>متوقف إلى أن تفعّله بنفسك</strong>. إذا سجّلت الدخول باشتراك قرش برو وفعّلته، يرفع التطبيق نسخة من إعداداتك وخطة ميزانيتك وعملياتك (ومعها اسم البنك وأرقام البطاقة إن حُفظت مع العملية) وملاحظات المساعد المحفوظة، ويحدّثها باستمرار. ولا تشمل النسخة المحادثات. وتتضمن النسخة أيضاً أوقات التحديث ومعرّفاً للجهاز يُستخدم لاكتشاف التعديلات المتعارضة بين الأجهزة.</p>
 <p>تُحفظ النسخة لدى <strong>Supabase</strong> في فرانكفورت بألمانيا، وتكون مشفّرة أثناء النقل وأثناء التخزين، وتقصر قواعد الوصول كل حساب على نسخته. والنسخة غير مشفّرة من طرف إلى طرف، لذا يستطيع موظفونا المخوّلون ومزوّد الاستضافة الوصول إليها تقنياً. ولا نصل إليها إلا عند الحاجة لتشغيل الخدمة، أو لمعالجة مشكلة تبلغنا بها، أو للوفاء بالتزام نظامي.</p>
 <p>يمنع إيقاف النسخ الاحتياطي رفع نسخ جديدة، لكنه لا يحذف النسخة المحفوظة. وتبقى النسخة كذلك عند انتهاء اشتراكك. ولحذفها، احذف حسابك (القسم ١٥) أو راسلنا.</p>
 
@@ -377,15 +384,16 @@ please say so in the subject line.</p>
 <h3>ما يُرسل مع كل رسالة</h3>
 <ul>
   <li>رسالتك والرسائل الأخيرة من المحادثة نفسها؛</li>
-  <li>ملخص لميزانيتك: ما خططت له وما صرفته وما تبقى لك في فترة الراتب الحالية، وادخارك وهدفك، والفواتير والأقساط، والرصيد المسجّل، وإجمالي كل فئة، واسمك الأول إن أدخلته؛</li>
+  <li>ملخص لميزانيتك: دخلك وموعد راتبك، وما خططت له وما صرفته وما تبقى لك في فترة الراتب الحالية، وادخارك وهدفك، والفواتير والأقساط، والأمنيات، والرصيد المسجّل، وإجمالي كل فئة، واسمك الأول إن أدخلته؛</li>
+  <li>تفاصيل آخر مشترياتك والمبالغ المستردة لك، وتفاصيل ما قبلها إذا احتاجها سؤالك: المبلغ والتاريخ والفئة، والاسم المحفوظ معها (مثل اسم المتجر) ما لم توقف مشاركة الأسماء؛</li>
   <li>أرقام الميزانية الأخرى اللازمة للإجابة عن سؤالك، ومنها إجماليات الفترات السابقة؛</li>
-  <li>أسماء فئاتك، وحالة اشتراكك في قرش برو والردود المتبقية وتاريخ التجديد، والتذكيرات المفعّلة؛</li>
+  <li>أسماء فئاتك، وعناوين بطاقات التحليلات، ولغتك وعملتك، وصيغة مخاطبتك بالعربية، وحالة اشتراكك في قرش برو والردود المتبقية وتاريخ التجديد، والتذكيرات المفعّلة، وما إذا كان النسخ الاحتياطي السحابي مفعّلاً، وما إذا كان الجهاز أندرويد أو آيفون، وما إذا كانت نسختك من قرش تقرأ رسائل البنك النصية؛</li>
   <li>ملاحظات المساعد المحفوظة، إذا كانت الذاكرة مفعّلة؛</li>
   <li>أسماء المتاجر والفواتير والأمنيات من ميزانيتك، ما لم توقف مشاركة الأسماء من إعدادات المحادثة.</li>
 </ul>
 <p>لا يرفق التطبيق بريدك الإلكتروني أو نصوص رسائل البنك أو بيانات البطاقات. أما ما تكتبه في رسالة أو ملاحظة فيُرسل كما كتبته، لذا نرجو ألا تكتب كلمات مرور أو أرقام بطاقات أو أي معلومات لا تريد معالجتها خارج جهازك.</p>
 <p>إذا استخدمت الميكروفون في المحادثة، تستقبل خدمة التعرف على الكلام في جهازك الصوت، ولا يتلقى قرش إلا النص.</p>
-<p>يمكنك في أي وقت تغيير اختيار مشاركة الأسماء من المحادثة، أو إيقاف الذاكرة، أو حذف الملاحظات، أو التوقف عن استخدام المساعد. وتسري هذه الخيارات على الرسائل اللاحقة.</p>
+<p>إذا أوقفت «قرش يشوف أرقامي» من إعدادات المحادثة، فلا تُرسل بيانات ميزانيتك ولا ملاحظاتك المحفوظة مع رسائلك. ويمكنك أيضاً في أي وقت تغيير اختيار مشاركة الأسماء من المحادثة، أو إيقاف الذاكرة، أو حذف الملاحظات، أو التوقف عن استخدام المساعد. وتسري هذه الخيارات على الرسائل اللاحقة.</p>
 
 <h3>مسار الرسالة وما يُحتفظ به</h3>
 <p>تمر رسالتك بخادمنا، الذي يتحقق من حسابك ومن حد استخدامك، ثم تُرسل إلى OpenAI في الولايات المتحدة، ويعود الرد بالطريق نفسه. وقد تمر الرسائل أيضاً على أداة السلامة لدى OpenAI. ويحتفظ خادمنا بإجمالي الاستخدام وسجلات الطلبات (أوقاتها وحالتها)، ولا يحتفظ بنص رسائلك أو الردود.</p>
