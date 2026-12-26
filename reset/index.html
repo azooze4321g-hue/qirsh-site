@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self'">
+  <title>تغيير كلمة المرور في قرش | Qirsh password reset</title>
+  <script defer src="/reset/reset.js"></script>
+  <style>
+    :root { color-scheme:light dark; --paper:#efebe2; --sheet:#fffdf7; --ink:#24211b; --muted:#5e584c; --gold:#805a13;
+      --rule:#ded7c8; --button:#25231e; --label:#fff9e9; --accent:#dbb75e }
+    @media (prefers-color-scheme:dark) {
+      :root { --paper:#151513; --sheet:#242420; --ink:#fbf6e9; --muted:#c7c2b7; --gold:#ecd192; --rule:#45443d;
+        --button:#ebcd82; --label:#24211b; --accent:#c29d4c }
+    }
+    * { box-sizing:border-box }
+    body { margin:0; min-height:100vh; min-height:100svh; display:grid; place-items:center;
+      padding:clamp(16px,5vw,48px); background:var(--paper); color:var(--ink);
+      font:1.04rem/1.75 Tahoma,Arial,sans-serif; text-align:center }
+    main { width:min(100%,28rem); padding:clamp(20px,6vw,38px); border:1px solid var(--rule);
+      background:var(--sheet); border-radius:24px; box-shadow:0 15px 42px #201a0c0a }
+    header { display:flex; align-items:center; justify-content:center; gap:.7rem; color:var(--gold);
+      font-size:1.15rem; font-weight:700 }
+    img { border-radius:12px }
+    h1 { margin:1.3rem 0 .9rem; font-size:clamp(1.43rem,6vw,1.85rem); line-height:1.45; text-wrap:balance }
+    h1 span { display:block; font-size:.74em; font-weight:600 }
+    p { margin:0; color:var(--muted); text-wrap:pretty }
+    p[lang=en] { margin-top:.55rem; font:1rem/1.5 system-ui,sans-serif }
+    section { border-top:1px solid var(--rule); padding-top:1.1rem }
+    button { width:100%; margin-top:1.5rem; padding:.75rem; border:0; border-radius:14px;
+      font:700 1.07rem/1.5 Tahoma,Arial,sans-serif; background:var(--button); color:var(--label); cursor:pointer }
+    button span { display:block; font-size:.9rem }
+    button:focus-visible { outline:3px solid var(--accent); outline-offset:4px }
+    button:active { opacity:.88 }
+  </style>
+</head>
+<body>
+  <main>
+    <header><span>قرش</span><img src="/assets/img/icon-192.png" width="44" height="44" alt=""><span lang="en" dir="ltr">Qirsh</span></header>
+    <h1>تغيير كلمة المرور<span lang="en" dir="ltr">Reset your password</span></h1>
+    <section id="ready" hidden>
+      <p>إذا طلبت تغيير كلمة المرور من هذا الجهاز، كمّل في تطبيق قرش. إذا ما طلبت التغيير، اقفل الصفحة.</p>
+      <p lang="en" dir="ltr">Continue on the phone you used to request the reset. If you didn’t request it, close this page.</p>
+      <button type="button" id="confirm" disabled hidden>كمّل في قرش<span lang="en" dir="ltr">Continue in Qirsh</span></button>
+    </section>
+    <section id="expired">
+      <p>افتح الرابط من آخر رسالة وصلتك على الجهاز اللي طلبت منه التغيير. إذا ما اشتغل، اختر «نسيت كلمة المرور؟» في قرش واطلب رابط جديد.</p>
+      <p lang="en" dir="ltr">Open the newest email on the phone you used to request the reset. If that doesn’t work, choose “Forgot password?” in Qirsh for a new link.</p>
+      <noscript><p>فعّل جافاسكربت وافتح الرسالة من جديد.</p><p lang="en" dir="ltr">Enable JavaScript and reopen the email.</p></noscript>
+    </section>
+    <section id="opening" role="status" hidden>
+      <p>جاري فتح قرش…</p>
+      <p lang="en" dir="ltr">Opening Qirsh…</p>
+    </section>
+  </main>
+</body>
+</html>
