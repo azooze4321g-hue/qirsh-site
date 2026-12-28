@@ -11,7 +11,31 @@
 
   function wear(coin, eyes, mouth, hands) {
     [[2, eyes], [3, mouth], [5, hands || 'hands_down']].forEach(function (p) { coin.children[p[0]].style.setProperty('--f', F[p[1]]); });
+    paint(coin);
   }
+  /* Samsung's browser darkens pictures on a dark phone, whatever the page says, but leaves a canvas alone. So he is drawn on one. */
+  var frames = new Image();
+  function paint(coin) {
+    var c = coin.querySelector('canvas'); if (!c) return;
+    var g = c.getContext('2d'); g.clearRect(0, 0, 64, 64);
+    all('i', coin).forEach(function (i) { g.drawImage(frames, i.style.getPropertyValue('--f') * 64, 0, 64, 64, 0, 0, 64, 64); });
+  }
+  frames.onload = function () {
+    all('.coin').forEach(function (coin) {
+      var c = document.createElement('canvas'); c.width = c.height = 64;
+      coin.appendChild(c); paint(coin); coin.classList.add('drawn');
+    });
+  };
+  frames.src = '/assets/img/coin.png';
+  /* Each of his 64 pixels takes a whole number of the screen's, so none comes out wider than the next. */
+  function crisp() {
+    all('.scene,.days').forEach(function (el) {
+      el.style.removeProperty('--coin');
+      var d = window.devicePixelRatio || 1, size = parseFloat(getComputedStyle(el).getPropertyValue('--coin'));
+      el.style.setProperty('--coin', Math.max(1, Math.round(size * d / 64)) * 64 / d + 'px');
+    });
+  }
+  crisp(); addEventListener('resize', crisp);
   function once(el, share, play) {
     new IntersectionObserver(function (seen, io) {
       if (seen[0].isIntersecting) { io.disconnect(); play(); }

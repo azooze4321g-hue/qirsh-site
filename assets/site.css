@@ -111,7 +111,9 @@ a[href^="mailto:"]{display:inline-block;direction:ltr;unicode-bidi:isolate;overf
 .status{margin:9px 0 0;font-size:16px;line-height:1.5!important;color:var(--muted)}
 .scene{--coin:96px;position:relative;width:248px;margin-top:calc(var(--coin)*.945)}
 .scene::before{content:"";position:absolute;inset:17%;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--ring) 30%,transparent),transparent 68%);opacity:var(--glow,1)}
-.scene>svg{display:block;width:100%}
+.scene>svg{display:block;width:100%;overflow:visible}
+.scene mask{mask-type:alpha}
+.scene .green{fill:var(--ring)}
 .scene circle{fill:none;stroke-width:7.2;stroke:var(--track)}
 .scene .arc{stroke:var(--ring);stroke-linecap:round;stroke-dasharray:100}
 .motion .scene .coin{cursor:pointer}
@@ -121,10 +123,12 @@ a[href^="mailto:"]{display:inline-block;direction:ltr;unicode-bidi:isolate;overf
 .moon{width:20px;margin-bottom:3px}
 .coin{position:absolute;width:var(--coin);height:var(--coin);left:calc(50% - var(--coin)/2);top:calc(var(--coin)*-.945);transform-origin:50% 55%}
 .coin i{position:absolute;inset:0;background:url("/assets/img/coin.png") calc(var(--f)*var(--coin)*-1) 0/calc(var(--coin)*24) var(--coin) no-repeat;image-rendering:pixelated}
+.coin canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+.coin.drawn i{display:none}
 .tag{position:absolute;left:50%;top:0;opacity:0;display:flex;align-items:center;gap:8px;padding:8px 14px 8px 11px;border-radius:12px;background:var(--card);color:var(--ink);font-weight:700;font-size:18px;box-shadow:0 3px 0 #1c1a1522,0 10px 24px #1c1a1526;white-space:nowrap}
 .tag img{image-rendering:pixelated}
 @media (max-height:699px) and (max-width:899px){
-  .scene{--coin:80px;width:212px}.mid{font-size:15px}.mid b{font-size:46px}
+  .scene{--coin:80px;width:212px}.mid{font-size:15px;padding:0 14%;text-align:center;text-wrap:balance}.mid b{font-size:46px}
   .first .say{font-size:16px;margin-top:8px;line-height:1.55!important}.first .act{margin-top:9px}.first .button{min-height:48px;padding-block:4px}.first .status{margin-top:5px}
 }
 @media (max-height:620px) and (max-width:899px){
